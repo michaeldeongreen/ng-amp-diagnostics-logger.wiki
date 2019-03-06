@@ -55,6 +55,11 @@ Build the library
 ```json
 ng build ngAmpDiagnosticsLogger
 ```
+Navigate to the library output folder @ */(project-directory}/dist/lib/ng-amp-diagnostics-logger* and publish to npmjs.com.  If this is the first time publishing, you will need to run the npm [adduser](https://docs.npmjs.com/cli/adduser)
+
+```bash
+npm publish
+```
 
 
 
