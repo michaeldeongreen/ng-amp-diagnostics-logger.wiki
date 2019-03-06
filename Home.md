@@ -39,4 +39,24 @@ ng g library ngAmpDiagnosticsLogger --prefix=lib
       ]
     }
 ```
+### To Test!
+
+First, make changes to your library.  Once this is done, compile and build the library:
+```json
+ng build ngAmpDiagnosticsLogger
+```
+
+Once this is done, you can test the changes in the main application because the path to the *typings* for the library is already referenced in the tsconfig.json file *path* section.
+
+### To Publish
+
+Build the library
+
+```json
+ng build ngAmpDiagnosticsLogger
+```
+
+
+
+
 
