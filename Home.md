@@ -51,6 +51,11 @@ Once this is done, you can test the changes in the main application because the 
 
 ### To Publish
 
+Update the library's package.json file version
+```json
+"version": "0.0.1",
+```
+
 Build the library
 
 ```json
@@ -61,8 +66,3 @@ Navigate to the library output folder @ */(project-directory}/dist/lib/ng-amp-di
 ```bash
 npm publish
 ```
-
-
-
-
-
