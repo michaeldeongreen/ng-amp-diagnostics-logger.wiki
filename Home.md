@@ -7,13 +7,36 @@
 * npm
 * Visual Studio Code
 
-###
+
+### Create the Angular application and navigate to project directory
 ```bash
-ng new ng-amp-diagnostics-logger
+ng new ng-amp-diagnostics-logger && cd ng-amp-diagnostics-logger
 ```
 
-####
+#### Create the library
 ```bash
-ng g library --project 
+ng g library ngAmpDiagnosticsLogger --prefix=lib
+``` 
 
+### In angular.json change Angular application default output, so there will be no collisions with the library
+```json
+"outputPath": "dist/src",
+```
+
+### In ng-package.json for the library change the default output, so there will be no collisions with the main application
+```json
+"dest": "../../dist/lib",
+```
+
+### In the tsconfig.json file for the Angular application, update the library path.  This allows for testing the library using the main project
+```json
+    "paths": {
+      "ng-amp-diagnostics-logger": [
+        "dist/lib"
+      ],
+      "ng-amp-diagnostics-logger/*": [
+        "dist/lib/*"
+      ]
+    }
+```
 
