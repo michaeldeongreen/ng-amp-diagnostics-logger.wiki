@@ -1,10 +1,11 @@
 # Overview of How ng-amp-diagnostics-logger was Created!
 
-## Tools
+## Prerequisites
 
 * angular-cli
 * bash
 * npm
+* npmjs.com Account
 * Visual Studio Code
 
 
